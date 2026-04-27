@@ -1,0 +1,2 @@
+# ShareTrigger
+small automation app
